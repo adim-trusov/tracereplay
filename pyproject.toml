@@ -1,0 +1,15 @@
+[project]
+name = "tracereplay"
+version = "0.1.0"
+description = "Replay failed HTTP traces from a JSONL log with capped retries."
+authors = [{ name = "Rafael Ribeiro" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+tracereplay = "tracereplay:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["tracereplay", "trace_store"]
